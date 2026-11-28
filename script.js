@@ -1,7 +1,4 @@
-/* =====================================================================
-   VOLTPRO - script.js - FIXED FOR GITHUB PAGES
-   Contact form now uses FormSubmit.co (no server needed)
-   ===================================================================== */
+
 (function () {
     "use strict";
 
